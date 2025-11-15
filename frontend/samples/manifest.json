@@ -1,0 +1,8 @@
+[
+  {
+    "id": "example-violin-ish",
+    "title": "Example Sine Wave",
+    "description": "Synthetic tone for wiring tests. Replace with a real WAV whenever you like.",
+    "file": "samples/example-violin-ish.wav"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "mfcc_params": {
+    "sr": 44100,
+    "n_mfcc": 40,
+    "n_fft": 2048,
+    "hop_length": 512
+  },
+  "vq": {
+    "k": 128,
+    "d": 40,
+    "random_state": 42
+  },
+  "labels": [
+    "Sound_Guitar",
+    "Sound_Drum",
+    "Sound_Piano",
+    "Sound_Violin"
+  ],
+  "nb": {
+    "alpha": 5.0
+  }
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instrument Classifier</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Instrument Classifier</h1>
+        <p>Choose a curated WAV or upload your own clip, listen to it, and let the model decide.</p>
+      </header>
+
+      <section class="panel" id="library-panel">
+        <div class="panel-heading">
+          <h2>Pick a clip</h2>
+          <p class="muted">Select a built-in sample or upload a WAV file.</p>
+        </div>
+
+        <div id="clip-library" class="clip-grid" role="list"></div>
+        <p class="hint">
+          Drop new WAVs into <code>frontend/samples/</code> and register them in
+          <code>manifest.json</code> to expand the library.
+        </p>
+
+        <div class="divider"><span>or upload</span></div>
+
+        <label class="upload-card" for="file-input">
+          <span class="upload-title">Upload a WAV</span>
+          <span class="upload-subtitle">Clips up to a few seconds work best.</span>
+          <input id="file-input" name="file" type="file" accept="audio/*,.wav" />
+        </label>
+      </section>
+
+      <section class="panel" id="preview-panel">
+        <div class="panel-heading">
+          <h2>Preview</h2>
+          <p class="muted" id="selected-label">No clip selected yet.</p>
+        </div>
+        <audio id="clip-preview" controls preload="metadata"></audio>
+        <button id="predict-button" type="button" disabled>Classify This Clip</button>
+      </section>
+
+      <section class="panel" id="results" hidden>
+        <div class="panel-heading">
+          <h2>Prediction</h2>
+          <p class="muted">Only the two most likely instruments are shown.</p>
+        </div>
+        <div class="prediction-card">
+          <div>
+            <span class="eyebrow">Most likely</span>
+            <p class="prediction-text" id="primary-prediction">No prediction yet.</p>
+          </div>
+          <div class="secondary" id="secondary-prediction"></div>
+        </div>
+      </section>
+
+      <section class="panel" id="status">
+        <h2>Status</h2>
+        <p id="status-output">Idle</p>
+      </section>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
