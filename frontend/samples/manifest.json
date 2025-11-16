@@ -1,8 +1,50 @@
 [
   {
-    "id": "example-violin-ish",
-    "title": "Example Sine Wave",
-    "description": "Synthetic tone for wiring tests. Replace with a real WAV whenever you like.",
-    "file": "samples/example-violin-ish.wav"
+    "id": "chopin-pno",
+    "title": "Etude op.25 no.11 - F. Chopin",
+    "description": "Classical Piano Etude",
+    "file": "samples/Chopin_-_Etude_in_A_op.25_No-11_(Piano_Performance_by_eldüendesüarez).wav"
+  },
+  {
+    "id": "monk-pno",
+    "title": "I'm confessing that I love you - T. Monk",
+    "description": "Jazz Piano classic",
+    "file": "samples/im_confessin_that_i_love_you.wav"
+  },
+  {
+    "id": "bach-vln",
+    "title": "Violin Partita - J.S. Bach",
+    "description": "Gigue from a Violin Parita",
+    "file": "samples/j_s_bach_3_partita_gigue__hilary_hahn.wav"
+  },
+  {
+    "id": "paganini-vln",
+    "title": "Caprice no. 14 - N. Paganini",
+    "description": "One of the 24 caprices for violin",
+    "file": "samples/niccol_paganini_-_caprice_for_solo_violin_op_1_no_14_sheet_music.wav"
+  },
+  {
+    "id": "gojira-drm",
+    "title": "The Art of Dying - Gojira",
+    "description": "Drum only track bu M. Duplantier",
+    "file": "samples/mario_duplantier_-_gojira_-_the_art_of_dying.wav"
+  },
+  {
+    "id": "jazz-drum",
+    "title": "Pocket Change - N. Smith",
+    "description": "Jazz Drum Solo",
+    "file": "samples/nate_smith_-_pocket_change.wav"
+  },
+  {
+    "id": "pinkfloyd-gtr",
+    "title": "Comfortably Numb - Pink Floyd",
+    "description": "Acoustic Guitar Solo",
+    "file": "samples/comfortably_numb_solo_-_pink_floyd_-_acoustic_guitar_cover.wav"
+  },
+  {
+    "id": "summertime-gtr",
+    "title": "Summertime - Arr. by C. Brennan",
+    "description": "Acoustic guitar of a jazz classic",
+    "file": "samples/summertime_-_jazz_acoustic_guitar_-_arranged__by_chris_brennan__chrisbrennanguitar.wav"
   }
 ]
